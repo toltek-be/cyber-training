@@ -411,6 +411,11 @@
           "url": "https://www.osint.industries/"
         },
         {
+          "name": "UserSearch",
+          "description": "Plateforme OSINT pour les enquêteurs : recherche de pseudos, d'adresses email et de numéros de téléphone à partir de sources publiques et de données premium intégrées dans une même interface. Certaines recherches de pseudos sont accessibles sans compte ; l'accès complet nécessite un compte et les données premium sont payantes. Les correspondances doivent être recoupées.",
+          "url": "https://usersearch.com/"
+        },
+        {
           "name": "WhatsMyName",
           "description": "Recherche un pseudo sur plusieurs centaines de plateformes simultanément pour cartographier l'empreinte numérique d'une identité.",
           "url": "https://whatsmyname.app/"
